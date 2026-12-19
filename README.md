@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/brand/icon.png" width="96" alt="星慕桌面图标">
+<img src="docs/brand/icon.svg" width="96" alt="星慕桌面图标">
 
 # 星慕桌面（XingMu Desktop）
 
@@ -47,7 +47,7 @@
 
 <p align="center">
   <img src="site/img/screensaver-aerial.jpg" width="49%" alt="航拍屏保">
-  <img src="site/img/columns.jpg" width="49%" alt="个性化：每排 App 数量">
+  <img src="site/img/screensaver-clock.jpg" width="49%" alt="时钟屏保">
 </p>
 
 ## 下载
@@ -133,8 +133,8 @@ adb uninstall com.xingmu.launcher
 小米 / Redmi、TCL / 雷鸟、海信 / Vidda、创维、索尼、海尔、OPPO 等国产电视与盒子，以及原生 Android TV。不同品牌打开 ADB 的方式见上表。
 
 <p align="center">
-  <img src="site/img/wallpaper.jpg" width="49%" alt="航拍壁纸">
-  <img src="site/img/phone.jpg" width="49%" alt="手机配置页">
+  <img src="site/img/menu.jpg" width="49%" alt="长按菜单：移动、隐藏、开机时打开">
+  <img src="site/img/folder.jpg" width="49%" alt="应用文件夹">
 </p>
 
 ## 许可

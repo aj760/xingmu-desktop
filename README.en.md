@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/brand/icon.png" width="96" alt="XingMu Desktop icon">
+<img src="docs/brand/icon.svg" width="96" alt="XingMu Desktop icon">
 
 # XingMu Desktop
 
@@ -47,7 +47,7 @@ An Android TV launcher designed after Apple TV: no ads, no recommendation feed â
 
 <p align="center">
   <img src="site/img/screensaver-aerial.jpg" width="49%" alt="Aerial screensaver">
-  <img src="site/img/columns.jpg" width="49%" alt="Personalization: apps per row">
+  <img src="site/img/screensaver-clock.jpg" width="49%" alt="Clock screensaver">
 </p>
 
 ## Download
@@ -132,8 +132,8 @@ adb uninstall com.xingmu.launcher
 Xiaomi / Redmi, TCL / Thunderbird, Hisense / Vidda, Skyworth, Sony, Haier, OPPO and other China-market TVs and boxes, plus stock Android TV. See the table above for how to enable ADB on each brand.
 
 <p align="center">
-  <img src="site/img/wallpaper.jpg" width="49%" alt="Aerial wallpaper">
-  <img src="site/img/phone.jpg" width="49%" alt="Phone config page">
+  <img src="site/img/menu.jpg" width="49%" alt="Long-press menu: move, hide, open on boot">
+  <img src="site/img/folder.jpg" width="49%" alt="App folder">
 </p>
 
 ## License
