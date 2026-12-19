@@ -1,0 +1,172 @@
+{
+  "releases": [
+    {
+      "v": "1.13",
+      "zh": [
+        "个性化面板升级为全屏设置页，左侧菜单加右侧列表，1:1 复刻电视桌面样式",
+        "新增无线网络设置：查看连接状态、扫描附近 WiFi、在桌面内输入密码连接，无需跳转系统设置",
+        "传输页独立重做，只支持 APK 安装，二维码直达传输页，界面不再显示 IP 地址",
+        "新增观影模式开关页，半透明黑底透出桌面壁纸，打开设置时桌面图标不重绘更流畅",
+        "顶部状态条的 IP 标签已移除"
+      ],
+      "en": [
+        "Personalize is now a full-screen settings page with a left menu and right list, matching the TV desktop look",
+        "New network settings: view connection, scan nearby Wi-Fi, and join with a password right on the desktop, no system settings needed",
+        "Rebuilt transfer page: APK only, QR goes straight to transfer, no IP address on screen",
+        "New cinema mode page; translucent black panel shows the wallpaper through it and Home tiles stop redrawing for smoother focus movement",
+        "Removed the IP chip from the top status bar"
+      ]
+    },
+    {
+      "v": "1.12",
+      "zh": [
+        "个性化面板改为黑色半透明背景，直接透出桌面壁纸，选壁纸时桌面叠在面板底下更直观",
+        "采用轻量透明混合而非毛玻璃模糊，焦点移动不卡顿"
+      ],
+      "en": [
+        "Personalize panel is now translucent black, showing the desktop wallpaper through it so changes are easier to preview",
+        "Uses lightweight alpha blending instead of a blur, keeping focus movement smooth"
+      ]
+    },
+    {
+      "v": "1.11",
+      "zh": [
+        "新增本地媒体中心：集中查看已传输的照片与视频，一键设为壁纸或屏保",
+        "新增观影/勿扰模式：一键调暗屏幕、隐藏桌面图标、暂停屏保，安静看片不被打扰",
+        "顶部状态条新增局域网 IP 显示，扫码传文件更方便",
+        "按方向键时目标图标闪一圈描边，焦点路径一眼可见",
+        "首次启动弹出按键引导，说明上键、确定键与返回键的用法"
+      ],
+      "en": [
+        "Local media center: browse transferred photos and videos in one place, set them as wallpaper or screensaver",
+        "Cinema / do-not-disturb mode: dim the screen, hide home icons and pause the screensaver for quiet viewing",
+        "Top status bar now shows the LAN IP for easier QR-code file transfer",
+        "A brief outline flashes on the target icon when you press a direction key, making focus movement clear",
+        "First-launch key guide explains the Up, OK and Back buttons"
+      ]
+    },
+    {
+      "v": "1.10",
+      "zh": [
+        "控制菜单「个性化」下方新增文件传输：手机扫码即可把 APK、图片、视频、文档传到电视",
+        "文件原样保存不压缩画质；图片可设为壁纸、视频可加入屏保",
+        "APK 可选系统安装器或免确认安装，首次使用会弹窗询问是否允许 ADB 调试",
+        "移除了原先回桌面自动扫描下载目录 APK 的旧安装提醒功能"
+      ],
+      "en": [
+        "File transfer added under Personalize in the control menu: send APKs, photos, videos and documents from your phone by scanning a QR code",
+        "Files are stored byte-for-byte without recompression; photos can become wallpaper and videos the screensaver",
+        "APKs can use the system installer or a confirmation-free install, with a one-time ADB debugging prompt",
+        "Removed the old home-screen APK scanner that prompted installs from Downloads"
+      ]
+    },
+    {
+      "v": "1.9",
+      "zh": [
+        "控制中心音量与亮度改为药丸式上下键，上键加、下键减，左右切换更跟手",
+        "在下载目录放入 APK 后回到桌面会自动识别并提醒安装，安装由系统确认"
+      ],
+      "en": [
+        "Volume and brightness in the control center are now pill-shaped up/down keys",
+        "APKs dropped into Downloads are detected on the home screen with an install prompt"
+      ]
+    },
+    {
+      "v": "1.8",
+      "zh": [
+        "修复添加视频失败：电视剩余空间不足 1 GB 时不再拒绝所有视频，小容量电视也能添加"
+      ],
+      "en": [
+        "Fixed video uploads being rejected when the TV had under 1 GB free"
+      ]
+    },
+    {
+      "v": "1.7",
+      "zh": [
+        "修正应用图标：房子缩小、蓝底加大圆角，与下载页左上角 Logo 完全一致"
+      ],
+      "en": [
+        "Fixed the app icon: smaller house on a rounded blue tile, matching the download page"
+      ]
+    },
+    {
+      "v": "1.6",
+      "zh": [
+        "应用图标和电视横幅换成全新房子 Logo，与下载页一致"
+      ],
+      "en": [
+        "App icon and TV banner use the new house logo, matching the download page"
+      ]
+    },
+    {
+      "v": "1.5",
+      "zh": [
+        "个性化面板改为深蓝灰纯色底，去掉发白的毛玻璃，电视上更跟手",
+        "保留白色焦点药丸和二维码白底，操作习惯不变"
+      ],
+      "en": [
+        "Personalize is now a flat deep-blue panel, no more frosted glass",
+        "White focus plates and the white QR card stay exactly as they were"
+      ]
+    },
+    {
+      "v": "1.4",
+      "zh": [
+        "应用长按菜单改为深色实底配蓝色聚焦条，去掉毛玻璃",
+        "菜单标题加分隔线，聚焦项更醒目，子菜单风格统一"
+      ],
+      "en": [
+        "The app long-press menu is now a flat dark panel with a blue focus rail",
+        "A divider under the title, clearer focus, and matching submenus"
+      ]
+    },
+    {
+      "v": "1.3",
+      "zh": [
+        "时间天气成为独立模块：在应用栏按上键直接进入，无需经过状态栏",
+        "聚焦后亮起光圈，短按确定键选地区，长按确定键移动位置"
+      ],
+      "en": [
+        "The weather clock is now its own module: press Up from the app row to reach it directly",
+        "Focus shows a ring; short OK opens city settings, long OK moves the clock"
+      ]
+    },
+    {
+      "v": "1.2",
+      "zh": [
+        "时间天气组件聚焦时亮起白色光圈，移动时变为蓝色",
+        "长按确定键直接进入移动模式，方向键任意移动时钟位置",
+        "大时钟与右侧小时钟同样支持移动"
+      ],
+      "en": [
+        "The clock card shows a white focus ring; it turns blue while moving",
+        "Hold OK to move the clock directly with the arrow keys",
+        "Large clock and right-side clock can be moved too"
+      ]
+    },
+    {
+      "v": "1.1",
+      "zh": [
+        "首次安装默认使用大时钟，无需再手动设置"
+      ],
+      "en": [
+        "Large clock is now the default on first install"
+      ]
+    },
+    {
+      "v": "1.0",
+      "zh": [
+        "星慕桌面首个正式版本",
+        "左上角透明时钟卡片：大字时间、公历与农历日期、天气与温度范围",
+        "时钟卡片可聚焦，确定键打开面板选择地区、方向键移动位置",
+        "设置框改为横向宽面板，上键焦点链延伸到天气时钟层"
+      ],
+      "en": [
+        "First release of XingMu Desktop",
+        "Transparent clock card: large time, Gregorian and lunar dates, weather and temperature range",
+        "Focus the card, press OK to choose a region and arrows to move it",
+        "Horizontal settings panel, with the up-key focus chain reaching the clock"
+      ]
+    }
+  ]
+}
