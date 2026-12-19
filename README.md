@@ -57,7 +57,7 @@
 | [`XingMuDesktop-1.13-standard.apk`](downloads/v1.13/XingMuDesktop-1.13-standard.apk) | Android 5.0 及以上，先装这个 |
 | [`XingMuDesktop-1.13-guard.apk`](downloads/v1.13/XingMuDesktop-1.13-guard.apk) | standard 装不上、提示不允许安装桌面类 App 时 |
 
-在线更新站与历史版本：<https://xingmu-launcher-update.pages.dev>，完整更新日志见 [`notes.json`](notes.json)。
+在线更新站与历史版本：<https://xingmu888.l2.ink>，完整更新日志见 [`notes.json`](notes.json)。
 
 ## 安装
 
