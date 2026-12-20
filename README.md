@@ -4,14 +4,14 @@
 
 # 星慕桌面（XingMu Desktop）
 
-**让电视重归纯净**
+**给国产电视的一块干净桌面。**
 
 参照 Apple TV 设计的 Android TV 桌面：没有广告，没有推荐流，只有你的 App、壁纸和航拍屏保。适合小米、TCL、创维、索尼等国产电视，也能装在盒子和投影仪上。开机自动进入，待机也不会被清理。
 
 **中文** · [English](README.en.md)
 
 <img alt="Android TV 5.0+" src="https://img.shields.io/badge/Android%20TV-5.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white">
-<img alt="版本" src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.13-2997ff?style=flat-square">
+<img alt="版本" src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.14-2997ff?style=flat-square">
 <img alt="许可证" src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-555555?style=flat-square">
 
 ![星慕桌面首页](site/img/home.jpg)
@@ -54,10 +54,10 @@
 
 | 安装包 | 用在 |
 |---|---|
-| [`XingMuDesktop-1.13-standard.apk`](downloads/v1.13/XingMuDesktop-1.13-standard.apk) | Android 5.0 及以上，先装这个 |
-| [`XingMuDesktop-1.13-guard.apk`](downloads/v1.13/XingMuDesktop-1.13-guard.apk) | standard 装不上、提示不允许安装桌面类 App 时 |
+| [`XingMuDesktop-1.14-standard.apk`](downloads/v1.14/XingMuDesktop-1.14-standard.apk) | Android 5.0 及以上，先装这个 |
+| [`XingMuDesktop-1.14-guard.apk`](downloads/v1.14/XingMuDesktop-1.14-guard.apk) | standard 装不上、提示不允许安装桌面类 App 时 |
 
-在线更新站与历史版本：<https://xingmu888.l2.ink>，完整更新日志见 [`notes.json`](notes.json)。
+在线更新站与历史版本：<https://xingmu-launcher-update.pages.dev>，完整更新日志见 [`notes.json`](notes.json)。
 
 ## 安装
 
@@ -106,7 +106,7 @@ Agent 说装好后，看它贴出的 `mCurrentFocus` 输出里有没有 `com.xin
 
 ```bash
 adb connect 192.168.1.20:5555
-adb install -r XingMuDesktop-1.13-standard.apk
+adb install -r XingMuDesktop-1.14-standard.apk
 adb shell pm grant com.xingmu.launcher android.permission.WRITE_SECURE_SETTINGS
 adb shell cmd notification allow_listener com.xingmu.launcher/com.xingmu.launcher.guard.RevivalListener
 adb shell appops set com.xingmu.launcher SYSTEM_ALERT_WINDOW allow
@@ -136,8 +136,6 @@ adb uninstall com.xingmu.launcher
   <img src="site/img/menu.jpg" width="49%" alt="长按菜单：移动、隐藏、开机时打开">
   <img src="site/img/folder.jpg" width="49%" alt="应用文件夹">
 </p>
-
-**严正公告**：禁止对本软件进行任何反编译，脱壳，逆向，破解等违规技术行为。禁止对本软件进行任何售卖或租借行为，否则所产生的一切后果由当事人负责！
 
 ## 许可
 

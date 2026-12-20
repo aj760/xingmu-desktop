@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "v": "1.14",
+      "zh": [
+        "修复无线网络设置：扫描附近 WiFi 不再为空，进入页面时申请定位权限，被拒时给出提示并可重新扫描",
+        "修复个性化设置菜单遥控器上下键失效的问题，现在可以到达传输 APK、观影模式和关于页面"
+      ],
+      "en": [
+        "Fixed network settings: nearby Wi-Fi scan no longer comes back empty, asks for location permission on entry, shows a hint and rescan when denied",
+        "Fixed the personalization menu so the remote's up/down keys reach Transfer APK, Cinema mode and About"
+      ]
+    },
+    {
       "v": "1.13",
       "zh": [
         "个性化面板升级为全屏设置页，左侧菜单加右侧列表，1:1 复刻电视桌面样式",
