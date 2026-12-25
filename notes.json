@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "v": "1.15",
+      "zh": [
+        "新增开机动态 Logo 动画：展示星慕桌面品牌标识，播完自动淡出进入桌面，任意按键或点击可跳过",
+        "修复网络设置页「加入网络」按钮遥控器焦点无法到达的问题，上下键和右键均可直达"
+      ],
+      "en": [
+        "Added a startup logo animation showing the XingMu Desktop brand mark, fading out to the desktop when done; any key or tap skips it",
+        "Fixed the remote focus path in network settings so the Join button is reachable with up/down or right"
+      ]
+    },
+    {
       "v": "1.14",
       "zh": [
         "修复无线网络设置：扫描附近 WiFi 不再为空，进入页面时申请定位权限，被拒时给出提示并可重新扫描",

@@ -11,7 +11,7 @@
 **中文** · [English](README.en.md)
 
 <img alt="Android TV 5.0+" src="https://img.shields.io/badge/Android%20TV-5.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white">
-<img alt="版本" src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.14-2997ff?style=flat-square">
+<img alt="版本" src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.15-2997ff?style=flat-square">
 <img alt="许可证" src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-MIT-555555?style=flat-square">
 
 ![星慕桌面首页](site/img/home.jpg)
@@ -54,8 +54,8 @@
 
 | 安装包 | 用在 |
 |---|---|
-| [`XingMuDesktop-1.14-standard.apk`](downloads/v1.14/XingMuDesktop-1.14-standard.apk) | Android 5.0 及以上，先装这个 |
-| [`XingMuDesktop-1.14-guard.apk`](downloads/v1.14/XingMuDesktop-1.14-guard.apk) | standard 装不上、提示不允许安装桌面类 App 时 |
+| [`XingMuDesktop-1.15-standard.apk`](downloads/v1.15/XingMuDesktop-1.15-standard.apk) | Android 5.0 及以上，先装这个 |
+| [`XingMuDesktop-1.15-guard.apk`](downloads/v1.15/XingMuDesktop-1.15-guard.apk) | standard 装不上、提示不允许安装桌面类 App 时 |
 
 在线更新站与历史版本：<https://xingmu-launcher-update.pages.dev>，完整更新日志见 [`notes.json`](notes.json)。
 
@@ -106,7 +106,7 @@ Agent 说装好后，看它贴出的 `mCurrentFocus` 输出里有没有 `com.xin
 
 ```bash
 adb connect 192.168.1.20:5555
-adb install -r XingMuDesktop-1.14-standard.apk
+adb install -r XingMuDesktop-1.15-standard.apk
 adb shell pm grant com.xingmu.launcher android.permission.WRITE_SECURE_SETTINGS
 adb shell cmd notification allow_listener com.xingmu.launcher/com.xingmu.launcher.guard.RevivalListener
 adb shell appops set com.xingmu.launcher SYSTEM_ALERT_WINDOW allow
