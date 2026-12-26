@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "v": "1.17",
+      "zh": [
+        "「神奇 App 效果」全新重做：桌面随焦点应用切换主题色，呈现悬浮大图标、弧线光带与景深小图标，并叠加更真实的分层雨雪、雷雨闪电、阳光、云雾与星点",
+        "新增节气与节日轻氛围：春节、中秋、元旦、国庆及二十四节气当天，时钟日期旁显示小徽章并带极淡主题色，其余日子保持纯净",
+        "新增 2027 元旦彩蛋：2027 年 1 月 1 日 0 时 0 分 0 秒自动绽放烟花并送上新年祝福，任意按键可跳过；如当时息屏，当天回到桌面首次仍会播放",
+        "原有「神奇 App 效果」开关与设置继续生效，升级后无需重新配置"
+      ],
+      "en": [
+        "Rebuilt the Magic App Effect: the focused app drives the scene colour with a floating hero tile, flowing light ribbons and depth-blurred tiles, layered with richer snow, rain, lightning, sunshine, clouds, fog and stars",
+        "Added quiet seasonal atmosphere: a subtle badge beside the clock date and a faint colour wash on Chinese holidays and the 24 solar terms; ordinary days stay untouched",
+        "Added a 2027 New Year egg: fireworks and a greeting fire at 00:00:00 on January 1, 2027, skippable with any key; if the screen is off at midnight, it plays once on the first return Home that day",
+        "The existing Magic App Effect toggle and preferences carry over without reconfiguration"
+      ]
+    },
+    {
       "v": "1.16",
       "zh": [
         "新增天气实景：桌面根据当地实时天气飘雪、下雨、雷雨闪电、出太阳、起云雾或显星点，可在个性化 → 天气里自由开关",
