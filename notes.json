@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "v": "1.16",
+      "zh": [
+        "新增天气实景：桌面根据当地实时天气飘雪、下雨、雷雨闪电、出太阳、起云雾或显星点，可在个性化 → 天气里自由开关",
+        "天气实景与壁纸、时钟和图标分层显示，打开面板或屏保时自动暂停，低性能电视自动降低粒子密度"
+      ],
+      "en": [
+        "Added live weather scenery on the desktop: snow, rain, thunderstorms, sunshine, clouds, fog or stars follow the local weather; toggle it in Personalize → Weather",
+        "The scenery sits between the wallpaper and the clock, pauses under panels and screensaver, and scales down particle density on lower-end TVs"
+      ]
+    },
+    {
       "v": "1.15",
       "zh": [
         "新增开机动态 Logo 动画：展示星慕桌面品牌标识，播完自动淡出进入桌面，任意按键或点击可跳过",

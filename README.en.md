@@ -11,7 +11,7 @@ An Android TV launcher designed after Apple TV: no ads, no recommendation feed �
 [中文](README.md) · **English**
 
 <img alt="Android TV 5.0+" src="https://img.shields.io/badge/Android%20TV-5.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white">
-<img alt="Version" src="https://img.shields.io/badge/version-1.15-2997ff?style=flat-square">
+<img alt="Version" src="https://img.shields.io/badge/version-1.16-2997ff?style=flat-square">
 <img alt="License" src="https://img.shields.io/badge/license-MIT-555555?style=flat-square">
 
 ![XingMu Desktop home](site/img/home.jpg)
@@ -54,8 +54,8 @@ An Android TV launcher designed after Apple TV: no ads, no recommendation feed �
 
 | Package | Use for |
 |---|---|
-| [`XingMuDesktop-1.15-standard.apk`](downloads/v1.15/XingMuDesktop-1.15-standard.apk) | Android 5.0 and above — install this first |
-| [`XingMuDesktop-1.15-guard.apk`](downloads/v1.15/XingMuDesktop-1.15-guard.apk) | When standard fails to install or the TV blocks launcher-type apps |
+| [`XingMuDesktop-1.16-standard.apk`](downloads/v1.16/XingMuDesktop-1.16-standard.apk) | Android 5.0 and above — install this first |
+| [`XingMuDesktop-1.16-guard.apk`](downloads/v1.16/XingMuDesktop-1.16-guard.apk) | When standard fails to install or the TV blocks launcher-type apps |
 
 Update site and past releases: <https://xingmu-launcher-update.pages.dev>; full changelog in [`notes.json`](notes.json).
 
@@ -105,7 +105,7 @@ Once the Agent says it's done, check that `com.xingmu.launcher` appears in the `
 
 ```bash
 adb connect 192.168.1.20:5555
-adb install -r XingMuDesktop-1.15-standard.apk
+adb install -r XingMuDesktop-1.16-standard.apk
 adb shell pm grant com.xingmu.launcher android.permission.WRITE_SECURE_SETTINGS
 adb shell cmd notification allow_listener com.xingmu.launcher/com.xingmu.launcher.guard.RevivalListener
 adb shell appops set com.xingmu.launcher SYSTEM_ALERT_WINDOW allow
